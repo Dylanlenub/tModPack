@@ -1,1 +1,6 @@
-{}
+{
+  "Scale": 2,
+  "EnableBackgrounds": false,
+  "HideWhileInventoryOpen": false,
+  "BiomeCheckDelay": 1.0
+}

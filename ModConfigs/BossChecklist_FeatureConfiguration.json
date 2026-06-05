@@ -1,1 +1,6 @@
-{}
+{
+  "DespawnMessageType": 2,
+  "LimbMessages": 0,
+  "MoonMessages": 2,
+  "EnableBossRadar": false
+}

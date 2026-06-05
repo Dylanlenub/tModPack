@@ -1,1 +1,19 @@
-{}
+{
+  "Mutant": false,
+  "Abom": false,
+  "Devi": false,
+  "Lumber": false,
+  "Squirrel": false,
+  "CatchNPCs": false,
+  "NPCSales": false,
+  "UnlimitedAmmo": false,
+  "UnlimitedConsumableWeapons": false,
+  "UnlimitedPotionBuffsOn120": false,
+  "ExtraBuffSlots": 0,
+  "ExtraLures": false,
+  "BannerRecipes": false,
+  "IncreaseMaxStack": false,
+  "Fountains": false,
+  "FasterLavaFishing": false,
+  "SafeTerraformers": true
+}

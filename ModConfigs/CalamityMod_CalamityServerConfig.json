@@ -1,1 +1,5 @@
-{}
+{
+  "BossZen": false,
+  "PlayerRespawnTime_BossAlive": 60,
+  "BossHealthBoost": 200.0
+}

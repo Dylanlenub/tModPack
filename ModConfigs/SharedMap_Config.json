@@ -1,3 +1,8 @@
 {
-  "shareInfo": {}
+  "shareInfo": {
+    "allowed": true,
+    "minutes": 5
+  },
+  "sharecooldown": 3,
+  "requestcooldown": 3
 }

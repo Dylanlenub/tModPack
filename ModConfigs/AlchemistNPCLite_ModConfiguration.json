@@ -1,1 +1,16 @@
-{}
+{
+  "JewelerSpawn": false,
+  "OperatorSpawn": false,
+  "MusicianSpawn": false,
+  "TinkererSpawn": false,
+  "LocatorRange": 1280,
+  "RevPrices": false,
+  "CatchNPC": false,
+  "ModItems": false,
+  "PotsPriceMulti": 5,
+  "StarPrice": 5000,
+  "WormholePrice": 2000,
+  "SiltSlushPrice": 3000,
+  "DesertFossilPrice": 4000,
+  "ShopChangeDelay": 15
+}

@@ -1,1 +1,4 @@
-{}
+{
+  "DisableAdvancedTargetingFeature": true,
+  "LoadoutBookSpeed": 2.0
+}
