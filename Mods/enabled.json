@@ -1,10 +1,12 @@
 [
+  "VFXPlus",
   "AutoTrash",
   "BetterAutosave",
   "BossChecklist",
   "BossCursor",
   "CanIShimmerThis",
   "Census",
+  "PersistentPlayerPosition",
   "CompatChecker",
   "FasterUI",
   "HairstylesUnlock",
@@ -50,9 +52,11 @@
   "ColouredModsRelics",
   "TerrariaAmbience",
   "TerrariaAmbienceAPI",
-  "WeaponOut",
   "BTitles",
   "Lights",
   "LightingEssentials",
-  "IPv6Remapper"
+  "IPv6Remapper",
+  "ImmersiveInventory",
+  "WeaponOutLite",
+  "WheresMyItems"
 ]
